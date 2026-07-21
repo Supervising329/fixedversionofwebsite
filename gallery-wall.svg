@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#dff4ff"/>
+  <path d="M0 292c123-41 251-34 384 19 129 52 268 45 416-21v310H0Z" fill="#2E7D32"/>
+  <path d="M96 370c172-26 371-16 606 30" stroke="#81C784" stroke-width="24" opacity=".8"/>
+  <rect x="80" y="174" width="190" height="122" fill="#fffdf1"/>
+  <path d="M65 176 175 102l113 74Z" fill="#6f5142"/>
+  <text x="44" y="545" font-family="Arial" font-size="42" font-weight="700" fill="#fff">Leak Repair</text>
+</svg>

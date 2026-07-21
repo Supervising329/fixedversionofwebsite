@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#dde9d3"/>
+  <rect y="310" width="900" height="310" fill="#9cad76"/>
+  <path d="M0 430c190-90 380 20 540-50 155-68 256-20 360 36v204H0Z" fill="#7f965b"/>
+  <rect x="95" y="170" width="260" height="190" fill="#f5f1e6"/>
+  <path d="M70 172 225 72l156 100Z" fill="#73584b"/>
+  <path d="M492 180c-35 78-20 156 62 197 81-41 96-119 61-197-24-52-61-88-61-88s-38 36-62 88Z" fill="#3b7a36"/>
+  <text x="48" y="560" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#fff">Before</text>
+</svg>

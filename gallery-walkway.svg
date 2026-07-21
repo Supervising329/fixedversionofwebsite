@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f7fbf5"/>
+  <rect y="340" width="800" height="260" fill="#2E7D32"/>
+  <path d="M30 472c110-88 231-132 365-132s258 44 375 132v128H30Z" fill="#6b4f3f"/>
+  <circle cx="186" cy="392" r="54" fill="#f7d794"/>
+  <circle cx="315" cy="418" r="58" fill="#f8a5c2"/>
+  <circle cx="467" cy="397" r="62" fill="#81C784"/>
+  <circle cx="602" cy="430" r="53" fill="#f19066"/>
+  <text x="44" y="545" font-family="Arial" font-size="42" font-weight="700" fill="#fff">Fixture Install</text>
+</svg>

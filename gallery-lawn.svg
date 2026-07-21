@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#dff4ff"/>
+  <rect y="305" width="900" height="315" fill="#57a958"/>
+  <path d="M0 442c215-82 360 20 540-42 146-50 244-18 360 46v174H0Z" fill="#2E7D32"/>
+  <path d="M390 620c70-132 182-205 337-219 41 64 48 138 22 219Z" fill="#c9c3ad"/>
+  <rect x="94" y="168" width="260" height="190" fill="#fffdf2"/>
+  <path d="M70 170 225 70l156 100Z" fill="#655044"/>
+  <rect x="132" y="224" width="82" height="134" fill="#8dbb75"/>
+  <path d="M512 177c-36 80-19 160 66 202 84-42 100-122 64-202-24-53-64-90-64-90s-41 37-66 90Z" fill="#2E7D32"/>
+  <circle cx="168" cy="430" r="38" fill="#f6d365"/>
+  <circle cx="230" cy="440" r="34" fill="#f8a5c2"/>
+  <text x="48" y="560" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#fff">After</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef7ea"/>
+  <rect y="280" width="800" height="320" fill="#2E7D32"/>
+  <path d="M358 600c-42-142-20-253 66-333 54 85 75 196 63 333Z" fill="#cfc7b0"/>
+  <path d="M309 410c-70-50-151-67-243-49 39 71 99 113 181 124 23 3 45 4 66 2-11-25-12-51-4-77Z" fill="#81C784"/>
+  <path d="M492 402c76-61 165-82 268-63-43 82-111 130-202 143-25 4-50 4-73 2 13-27 15-55 7-82Z" fill="#81C784"/>
+  <text x="44" y="545" font-family="Arial" font-size="42" font-weight="700" fill="#fff">Walkway</text>
+</svg>

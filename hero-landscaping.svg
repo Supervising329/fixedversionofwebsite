@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#e7f4e6"/>
+  <path d="M0 360c131-59 278-65 440-17 127 37 247 34 360-8v265H0Z" fill="#2E7D32"/>
+  <path d="M150 600 392 280 652 600Z" fill="#b8b09c"/>
+  <path d="M238 484h330M295 400h198M190 550h410" stroke="#8c8675" stroke-width="10"/>
+  <text x="44" y="545" font-family="Arial" font-size="42" font-weight="700" fill="#fff">Water Heater</text>
+</svg>

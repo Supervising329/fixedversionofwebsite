@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <rect width="500" height="500" fill="#eaf5e9"/>
+  <circle cx="250" cy="175" r="88" fill="#c89f7a"/>
+  <path d="M110 500c18-111 72-166 140-166s122 55 140 166Z" fill="#2E7D32"/>
+  <path d="M166 163c11-77 58-116 138-92 39 12 61 43 64 92-61-35-126-35-202 0Z" fill="#333333"/>
+  <text x="250" y="455" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#fff">Owner</text>
+</svg>
